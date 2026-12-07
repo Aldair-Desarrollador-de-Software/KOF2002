@@ -35,3 +35,7 @@ Aparece "La app se cerró la vez anterior"	Es un reporte de fallo interno de la 
 Consejos para subirlo a GitHub
 Agrega un .gitignore con al menos local.properties, build/, .gradle/ y .idea/.
 Los archivos grandes pueden dar problemas. GitHub rechaza archivos de más de 100 MB y avisa con más de 50 MB. En este proyecto, kf2k2mp2.zip pesa unos 83 MB y el núcleo arm64-v8a unos 63 MB. Usa Git LFS para esos archivos.
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/cc9e2cc9-bf8d-4f75-9ab6-279511abc627" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/1634e39f-2fa6-4d2c-b7c8-66240d2ba4b6" />
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/49a87cfb-2dcd-4146-bf8e-121c589e55c8" />
+
