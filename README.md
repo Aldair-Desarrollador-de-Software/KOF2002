@@ -1,5 +1,6 @@
 Subi el proyecto por partes ya que github no me permite subir archivos grandes
-
+Lo subi a drive APK: https://drive.google.com/file/d/16-3peE6F0Oaaa4M45SEUzHzuDxnFbFpo/view?usp=sharing
+Proyecto: https://drive.google.com/file/d/1BscNB8aUNkhy52WWXlUgV3FEqmRYcVQ2/view?usp=sharing
 Requisitos
 Android Studio Flamingo (2022.2.1), que incluye JDK 17.
 Android SDK Platform 33 (Android 13).
